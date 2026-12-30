@@ -8,6 +8,10 @@ A daily plan for engineering students getting ready for campus placements. It de
 
 I'm the founder. This page shows the product. The code is private.
 
+## The project on one page
+
+<a href="images/poster.png"><img src="images/poster.png" width="480" alt="Poster: the problem, the product and the result. 33 plans sold, and the first task moved up from 1,655 to about 610 pixels"></a>
+
 ## The problem
 
 Before placements, a student has six tabs open and four playlists saved, and still doesn't know what to study tomorrow. Good free lessons are everywhere. Choosing between them takes the time that should go into studying.
